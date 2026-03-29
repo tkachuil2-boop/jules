@@ -1,0 +1,28 @@
+{
+  "name": "claude-code-explainer",
+  "version": "1.0.0",
+  "description": "Premium 50-60 second explainer video for Claude Code",
+  "scripts": {
+    "start": "remotion studio src/index.ts",
+    "build": "remotion render src/index.ts Main out/video.mp4",
+    "test": "eslint src"
+  },
+  "dependencies": {
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0",
+    "remotion": "^4.0.0"
+  },
+  "devDependencies": {
+    "@remotion/cli": "^4.0.441",
+    "@remotion/eslint-config": "^4.0.0",
+    "@remotion/eslint-plugin": "^4.0.441",
+    "@types/react": "^18.0.0",
+    "@typescript-eslint/eslint-plugin": "^8.57.2",
+    "@typescript-eslint/parser": "^8.57.2",
+    "eslint": "^8.0.0",
+    "eslint-plugin-react": "^7.37.5",
+    "eslint-plugin-react-hooks": "^7.0.1",
+    "prettier": "^3.0.0",
+    "typescript": "^5.0.0"
+  }
+}
